@@ -1,0 +1,67 @@
+.departments-page {
+  min-height: calc(100vh - 70px);
+  background: var(--page-bg);
+}
+
+.departments-hero {
+  background: linear-gradient(135deg, var(--primary) 0%, #004080 100%);
+  color: white;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.departments-hero h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.departments-hero p {
+  opacity: 0.9;
+}
+
+.departments-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.department-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-color);
+}
+
+.department-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.department-icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.department-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.department-card p {
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.department-doctors {
+  font-size: 0.9rem;
+  color: var(--primary);
+  font-weight: 600;
+  margin-bottom: 16px;
+}

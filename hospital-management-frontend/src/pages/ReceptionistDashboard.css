@@ -1,0 +1,120 @@
+.rx-page {
+  padding: 32px;
+}
+
+.rx-header h1 {
+  font-size: 1.75rem;
+  margin-bottom: 4px;
+}
+
+.rx-header p {
+  color: var(--text-secondary, var(--gray-500));
+  margin-bottom: 24px;
+}
+
+.rx-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.rx-stat {
+  background: var(--card-bg, var(--white));
+  border: 1px solid var(--border-color, var(--gray-200));
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+.rx-stat .num {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.rx-stat .label {
+  color: var(--text-secondary, var(--gray-500));
+  font-size: 0.9rem;
+}
+
+.rx-card {
+  background: var(--card-bg, var(--white));
+  border: 1px solid var(--border-color, var(--gray-200));
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+.rx-card h3 {
+  margin-bottom: 16px;
+}
+
+.rx-empty {
+  color: var(--text-secondary, var(--gray-500));
+}
+
+.rx-table-wrap {
+  overflow-x: auto;
+}
+
+.rx-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rx-table th,
+.rx-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color, var(--gray-200));
+  vertical-align: top;
+}
+
+.rx-table th {
+  color: var(--text-secondary, var(--gray-600));
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.rx-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rx-btn {
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  background: var(--gray-100);
+  color: var(--text-primary, var(--gray-800));
+}
+
+.rx-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.rx-btn.approve { background: #d1fae5; color: #059669; }
+.rx-btn.reject { background: #fee2e2; color: var(--danger); }
+.rx-btn.cancel { background: #ffe4e6; color: #be123c; }
+.rx-btn.pending { background: #fef3c7; color: #d97706; }
+
+.rx-badge {
+  display: inline-flex;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.rx-badge.pending { background: #fef3c7; color: #d97706; }
+.rx-badge.approved { background: #d1fae5; color: #059669; }
+.rx-badge.rejected { background: #fee2e2; color: var(--danger); }
+.rx-badge.cancelled { background: #ffe4e6; color: #be123c; }
+.rx-badge.completed { background: var(--primary-light); color: var(--primary); }
+

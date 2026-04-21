@@ -1,0 +1,90 @@
+.doctors-page {
+  background: var(--gray-50);
+  min-height: calc(100vh - 70px);
+}
+
+.doctors-hero {
+  background: linear-gradient(135deg, var(--primary) 0%, #004080 100%);
+  color: white;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.doctors-hero h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.doctors-hero p {
+  opacity: 0.9;
+}
+
+.doctors-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.doctors-filters {
+  margin-bottom: 32px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  max-width: 400px;
+  margin-bottom: 20px;
+  padding: 12px 20px;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.search-icon {
+  margin-right: 12px;
+  opacity: 0.6;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  font-size: 1rem;
+}
+
+.search-box input:focus {
+  outline: none;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 500;
+  background: var(--white);
+  color: var(--gray-600);
+  border: 2px solid var(--gray-200);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 64px 24px;
+  color: var(--gray-500);
+}
